@@ -8,7 +8,9 @@ class solution{
       prev=curr;
       curr=n;
     }
-    head=prev;
+    // head=prev;
+    // return head;
     return prev;
+    
   }
 }
