@@ -12,7 +12,6 @@ class Solution{
       else{
         count--;
       }
-
     count=0;
       for(int num : arr) {
         if(cnadidate==num){
